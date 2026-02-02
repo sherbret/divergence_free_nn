@@ -1,0 +1,9 @@
+name: censure
+channels:
+  - anaconda
+  - pytorch
+  - conda-forge
+dependencies:
+  - jupyter
+  - pytorch
+  - pip
