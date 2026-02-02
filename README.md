@@ -25,7 +25,9 @@ We provide a Python Jupyter Notebook with example code to reproduce the experime
 
 ## CENSURE model
 
-Our proposed parameterization of divergence-free neural networks is implemented in Pytorch in the file [`censure.py`](models/censure.py). The pre-trained weights are available at: https://github.com/sherbret/divergence_free_nn/releases/tag/v1.0 (to be downloaded and placed in the folder [`pretrained_weights`](pretrained_weights)).
+Our proposed parameterization of divergence-free neural networks is implemented in Pytorch in the file [`censure.py`](models/censure.py).
+
+The pre-trained weights are available at: https://github.com/sherbret/divergence_free_nn/releases/tag/v1.0 (to be downloaded and placed in the folder [`pretrained_weights`](pretrained_weights)).
 
 
 ## Acknowledgements
