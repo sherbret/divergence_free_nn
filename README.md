@@ -1,5 +1,4 @@
-# Divergence-Free Neural Networks with Application to Image Denoising (ICLR'26)
-
+# Divergence-Free Neural Networks with Application to Image Denoising
 Sébastien Herbreteau and Etienne Meunier
 
 ## News
