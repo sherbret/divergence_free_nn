@@ -32,11 +32,7 @@ The pre-trained weights are available at: https://github.com/sherbret/divergence
 
 ## Acknowledgements
 
-This work was granted access to the HPC resources of IDRIS under the allocation 2025-AD011015932R1 made by GENCI.
-
-Etienne Meunier was partially supported by the Research Programme ``PPR Ocean \& Climate'' through a postdoctoral scholarship.
-
-We thank Cédric Herzet for fruitful discussions.
+The authors acknowledge the support of the Research Group IASIS of the CNRS Informatics (Project DIVIN). Etienne Meunier was partially supported by the Research Programme "PPR Ocean \& Climate" through a postdoctoral scholarship. This work was granted access to the HPC resources of IDRIS under the allocation 2025-AD011015932R1 made by GENCI. We thank Cédric Herzet for fruitful discussions. 
 
 ## Citation
 
@@ -44,7 +40,7 @@ We thank Cédric Herzet for fruitful discussions.
 @inproceedings{
 herbreteau2026divergencefree,
 title={Divergence-Free Neural Networks with Application to Image Denoising},
-author={Herbreteau, S\'ebastien and Meunier, Etienne},
+author={S{\'e}bastien Herbreteau and Etienne Meunier},
 booktitle={The Fourteenth International Conference on Learning Representations},
 year={2026},
 url={https://openreview.net/forum?id=a5lL1ygtkG}
