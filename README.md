@@ -37,12 +37,12 @@ The authors acknowledge the support of the Research Group IASIS of the CNRS Info
 ## Citation
 
 ```BibTex
-@inproceedings{
-herbreteau2026divergencefree,
-title={Divergence-Free Neural Networks with Application to Image Denoising},
-author={S{\'e}bastien Herbreteau and Etienne Meunier},
-booktitle={The Fourteenth International Conference on Learning Representations},
-year={2026},
-url={https://openreview.net/forum?id=a5lL1ygtkG}
+@inproceedings{herbreteau2026divergence,
+  title={Divergence-Free Neural Networks with Application to Image Denoising},
+  author={Herbreteau, S{\'e}bastien and Meunier, Etienne},
+  booktitle={International Conference on Learning Representations},
+  volume={2026},
+  pages={145778--145802},
+  year={2026}
 }
 ```
